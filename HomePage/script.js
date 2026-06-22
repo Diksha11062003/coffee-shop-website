@@ -48,7 +48,7 @@ const bookingForm = document.querySelector(".booking-form");
 if(bookingForm){
     bookingForm.addEventListener("submit", function(e){
         e.preventDefault();
-        alert("Your reservation request has been submitted!");
+        alert("Fill the form!");
     });
 }
 const socialLinks = document.querySelectorAll(".socials a");
